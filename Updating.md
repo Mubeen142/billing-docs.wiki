@@ -5,9 +5,7 @@
 * Before you update, make sure your Pterodactyl is running the latest version
 
 ### Automatic Updating
-1. `cd /var/www/pterodactyl`
-2. `php artisan billing:install`
-3. Yeah, it's that easy. You're done.
+1. `cd /var/www/pterodactyl && php artisan billing:install`
 
 ### Manual Updating
 1. Download latest billing module files
