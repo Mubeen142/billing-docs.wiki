@@ -6,7 +6,7 @@
 
 **## Create Plan(s)**
 
-1. `Admin area -> Billing -> Plans-> Create New`
+1. `Admin area -> Billing -> Plans -> Create New`
 2. Select Game you created earlier, Set resources for the plans, set a price, purchase limit, etc...
 3. Click Submit
 
