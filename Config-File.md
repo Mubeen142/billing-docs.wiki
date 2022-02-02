@@ -1,5 +1,3 @@
-## Billing Module Pterodactyl
-
 ### General File Configuration(s)
 
 The default config file is located in 
