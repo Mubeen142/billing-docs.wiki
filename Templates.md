@@ -13,4 +13,4 @@ After duplicating, you can start editing the brand new theme folder and start cr
 
 To switch to your new theme, head to `Admin area -> GMD -> Active Template` and select your new theme.
 
-NOTE: It's only possible to use Billing Module spesific themes, it's not possible to use themes for pterodactyl, they have to be billing module specific themes. We provide minimal support when it comes to making custom themes 
+NOTE: It's only possible to use Billing Module spesific themes, it's not possible to use themes for pterodactyl, they have to be billing module specific themes. We can't provide much support with custom themes
