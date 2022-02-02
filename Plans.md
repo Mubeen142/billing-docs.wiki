@@ -10,7 +10,7 @@
 2. Select Game you created earlier, Set resources for the plans, set a price, purchase limit, etc...
 3. Click Submit
 
-### Errors
+## Errors
 
 Error 500 when visiting the Plans Page, this means you've forgotton a step inside the readme file. Please complete the following steps depending on your installation method
 
