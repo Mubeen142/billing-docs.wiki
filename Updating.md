@@ -5,7 +5,8 @@
 * Before you update, make sure your Pterodactyl is running the latest version
 
 ### Automatic Updating
-1. `cd /var/www/pterodactyl && php artisan billing:install`
+1. `cd /var/www/pterodactyl && php artisan billing:inst`
+2. `cd /var/www/pterodactyl && php artisan billing:install stable {license_key}`
 
 ### Manual Updating
 1. Upload all the folders you see to "/var/www/pterodactyl" ( Enable option to overwrite old files )
