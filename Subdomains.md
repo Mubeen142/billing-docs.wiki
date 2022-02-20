@@ -1,5 +1,3 @@
-# Billing System Subdomains
-
 ## What are subdomains?
 
 Subdomains allow users to set a domain for their server to connect through. In traditional Pterodactyl, users have to conenct through a IP-address to their server, for example `123.456.78:26623` - Subdomains allow your users to connect to their server with a simple domain, for example `woodmc.panel.net`
