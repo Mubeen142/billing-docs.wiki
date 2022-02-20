@@ -5,6 +5,8 @@ You can add as many domains as you wish, the user can select their preffered one
 
 ## Configuring Subdomains
 
+Note: The subdomain feature only works with CloudFlare.
+
 1. Install SDK: `cd /var/www/pterodactyl && composer require cloudflare/sdk`
 2. Head to _Admin area -> Billing -> Domain -> API Settings -> Create New_
 3. Enter the details:
