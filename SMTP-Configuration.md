@@ -29,7 +29,7 @@ Php comes with an internal mailer which lets you send emails from the server. It
 * The username is your email address (e.g. dave@outlook.com or kevin@hotmail.fr)
 * The password is your email account password
 * The name field should be your website name (though you can put anything here)
-* The host is smtp-mail.outlook.com (port: 587, encryption: STARTTLS)
+* The host is smtp-mail.outlook.com (port: 587, encryption: TLS)
 
 ## Other SMTP servers
 * The username is the email address from your SMTP server
