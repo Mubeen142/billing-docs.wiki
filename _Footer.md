@@ -1,1 +1,1 @@
-Please select an item from the right sidebar to get the docs on. Our discord: https://discord.gg/vertisan
+Please select an item from the right sidebar to get the docs on. Our discord: https://discord.gg/vertisan-760945720470667294
